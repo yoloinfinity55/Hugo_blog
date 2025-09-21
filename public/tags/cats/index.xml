@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Cats on Hugo Blog</title>
+    <link>//localhost:1313/tags/cats/</link>
+    <description>Recent content in Cats on Hugo Blog</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <managingEditor>yoloinfinity55@gmail.com (John L)</managingEditor>
+    <webMaster>yoloinfinity55@gmail.com (John L)</webMaster>
+    <copyright>© 2025 John L</copyright>
+    <lastBuildDate>Mon, 15 Sep 2025 00:00:00 +0000</lastBuildDate><atom:link href="//localhost:1313/tags/cats/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>咖啡店猫 (Coffee Shop Cat)</title>
+      <link>//localhost:1313/112-%E5%92%96%E5%95%A1%E5%BA%97%E7%8C%AB/</link>
+      <pubDate>Mon, 15 Sep 2025 00:00:00 +0000</pubDate>
+      <author>yoloinfinity55@gmail.com (John L)</author>
+      <guid>//localhost:1313/112-%E5%92%96%E5%95%A1%E5%BA%97%E7%8C%AB/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>缙云石宕</title>
+      <link>//localhost:1313/119-%E7%BC%99%E4%BA%91%E7%9F%B3%E5%AE%95/</link>
+      <pubDate>Thu, 11 Sep 2025 00:00:00 +0000</pubDate>
+      <author>yoloinfinity55@gmail.com (John L)</author>
+      <guid>//localhost:1313/119-%E7%BC%99%E4%BA%91%E7%9F%B3%E5%AE%95/</guid>
+      <description></description>
+      
+    </item>
+    
+  </channel>
+</rss>

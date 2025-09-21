@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tips on Hugo Blog</title>
+    <link>//localhost:1313/tags/tips/</link>
+    <description>Recent content in Tips on Hugo Blog</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <managingEditor>yoloinfinity55@gmail.com (John L)</managingEditor>
+    <webMaster>yoloinfinity55@gmail.com (John L)</webMaster>
+    <copyright>© 2025 John L</copyright>
+    <lastBuildDate>Sun, 23 Feb 2020 00:00:00 +0000</lastBuildDate><atom:link href="//localhost:1313/tags/tips/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>How I Learned to Stop Procrastinating</title>
+      <link>//localhost:1313/stop-procrastinating/</link>
+      <pubDate>Sun, 23 Feb 2020 00:00:00 +0000</pubDate>
+      <author>yoloinfinity55@gmail.com (John L)</author>
+      <guid>//localhost:1313/stop-procrastinating/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Fearlessness: How to Stop Running from Space</title>
+      <link>//localhost:1313/fearlessness/</link>
+      <pubDate>Tue, 11 Feb 2020 00:00:00 +0000</pubDate>
+      <author>yoloinfinity55@gmail.com (John L)</author>
+      <guid>//localhost:1313/fearlessness/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>7 Things You Should Know About Running a Small Business</title>
+      <link>//localhost:1313/small-business/</link>
+      <pubDate>Wed, 16 Jan 2019 00:00:00 +0000</pubDate>
+      <author>yoloinfinity55@gmail.com (John L)</author>
+      <guid>//localhost:1313/small-business/</guid>
+      <description></description>
+      
+    </item>
+    
+  </channel>
+</rss>

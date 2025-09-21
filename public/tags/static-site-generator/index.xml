@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Static Site Generator on Hugo Blog</title>
+    <link>//localhost:1313/tags/static-site-generator/</link>
+    <description>Recent content in Static Site Generator on Hugo Blog</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <managingEditor>yoloinfinity55@gmail.com (John L)</managingEditor>
+    <webMaster>yoloinfinity55@gmail.com (John L)</webMaster>
+    <copyright>© 2025 John L</copyright>
+    <lastBuildDate>Sat, 20 Sep 2025 00:00:00 +0000</lastBuildDate><atom:link href="//localhost:1313/tags/static-site-generator/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Build a Website in Minutes with 11ty</title>
+      <link>//localhost:1313/build-a-website-in-minutes-with-11ty/</link>
+      <pubDate>Sat, 20 Sep 2025 00:00:00 +0000</pubDate>
+      <author>yoloinfinity55@gmail.com (John L)</author>
+      <guid>//localhost:1313/build-a-website-in-minutes-with-11ty/</guid>
+      <description></description>
+      
+    </item>
+    
+  </channel>
+</rss>
